@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+    welcome to Everything by tife STORE🏬🛒🛍️
+    </title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header-inner">
+        <div class="brand">
+          <h2>Everything by Tife</h2>
+          <p class="tag">A common platform for all your shopping needs</p>
+        </div>
+
+        <nav class="nav">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#accessories" id="nav-accessories">Accessories</a></li>
+            <li><a href="#video">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <div class="cart">
+            <span class="cart-icon">🛒</span>
+            <span id="cartCount" class="cart-count">0</span>
+          </div>
+          <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <h1>Welcome to TIFE CLOTHING STORE🏬🛒🛍️</h1>
+      <p>Your one-stop shop for the latest fashion trends😊</p>
+
+      <section class="products">
+        <h2>Featured</h2>
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-image">
+              <div class="placeholder">👕</div>
+            </div>
+            <h3>T-shirt</h3>
+            <div class="price">$19.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="1">Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <div class="placeholder">🧥</div>
+            </div>
+            <h3>Hoodie</h3>
+            <div class="price">$39.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="2">Add to Cart</button>
+          </div>
+               <div class="product-card">
+            <div class="product-image">
+              <div class="placeholder">👖</div  >
+        </div>
+            <h3>Jeans</h3>
+            <div class="price">$49.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="3">Add to Cart</button>
+          </div>
+        </div>
+            <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">👗</div>
+            </div>
+            <h3>Dress</h3>
+            <div class="price">$59.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="4">Add to Cart</button>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <div class="placeholder">👟</div>
+            </div>
+            <h3>Sneakers</h3>
+            <div class="price">$69.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="5">Add to Cart</button>
+        </div>
+        <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">🧢</div>
+            </div>
+            <h3>Cap</h3>
+            <div class="price">$14.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="6">Add to Cart</button>
+          </div>
+          <div class="product-card">
+            <div class="product-image">
+              <div class="placeholder">👜</div>
+            </div>
+            <h3>Handbag</h3>
+            <div class="price">$89.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="7">Add to Cart</button>
+          </div>
+        </div>
+            <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">🩳</div>
+            </div>
+            <h3>Shorts</h3>
+            <div class="price">$27.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="13">Add to Cart</button>
+
+      </section>
+
+      <!-- Accessories (hidden until user clicks nav 'Accessories') -->
+      <section id="accessories" class="products accessories-hidden">
+        <h2>Phone Accessories</h2>
+        <p>Explore our range of stylish and functional phone accessories to complement your look.</p>
+
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-image"><div class="placeholder">📱</div></div>
+            <h3>Phone Case</h3>
+            <div class="price">$14.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="4">Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image"><div class="placeholder">🎧</div></div>
+            <h3>Wireless Earbuds</h3>
+            <div class="price">$59.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="5">Add to Cart</button>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image"><div class="placeholder">🔌</div></div>
+            <h3>Charging Cable</h3>
+            <div class="price">$9.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="6">Add to Cart</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Video section: replace the YouTube link or provide a local MP4 at videos/about-clothing.mp4 -->
+      <section id="video" class="video-section">
+        <h2>About Our Clothing</h2>
+        <p>Learn more about our materials, fit, and care tips.</p>
+          <div class="video-wrapper">
+            <!-- Embedded YouTube video (provided URL) -->
+            <iframe src="https://www.youtube.com/embed/wxuMk_NPrgU" title="About our clothing" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+      </section>
+
+    </main>
+            <h3>Scarf</h3>
+            <div class="price">$29.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="9">Add to Cart</button>
+          </div>
+          </div>
+          <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">👚</div>
+            </div>
+            <h3>Blouse</h3>
+            <div class="price">$34.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="10">Add to Cart</button>
+          </div>
+        </div>
+            <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">👔</div>
+            </div>
+            <h3>Formal Shirt</h3>
+            <div class="price">$44.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="11">Add to Cart</button>
+          </div>
+          <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">⌚</div>
+            </div>
+            <h3>Chinos</h3>
+            <div class="price">$54.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="12">Add to Cart</button>
+          </div>
+        </div>
+          <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">🩳</div>
+            </div>
+            <h3>Shorts</h3>
+            <div class="price">$27.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="13">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">🥿</div>
+            </div>
+            <h3>Flats</h3>
+            <div class="price">$39.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="14">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">🧥</div>
+            </div>
+            <h3>Jacket</h3>
+            <div class="price">$79.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="15">Add to Cart</button>
+          </div>
+
+        </div>
+        <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">👒</div>
+            </div>
+            <h3>Hat</h3>
+            <div class="price">$22.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="16">Add to Cart</button>
+          </div>
+          <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">🧤</div>
+            </div>
+            <h3>Gloves</h3>
+            <div class="price">$24.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="17">Add to Cart</button>
+          </div>
+          <div class="product-card"> </div>
+            <div class="product-image">
+              <div class="placeholder">🧦</div>
+            </div>
+            <h3>Socks</h3>
+            <div class="price">$9.99</div>
+            <div class="stock">In stock</div>
+            <button class="add-btn" data-product-id="18">Add to Cart</button>
+
+
+
+      </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© Tife Clothing</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
